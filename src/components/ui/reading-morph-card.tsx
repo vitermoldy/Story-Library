@@ -481,3 +481,4 @@ export default function ReadingMorphCard({
       ref={cardRef}
       className={"rmc-card" + (className ? " " + className : "")}
       style={{ width, height }}
+      tabIndex={0}
