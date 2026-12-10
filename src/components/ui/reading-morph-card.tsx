@@ -422,3 +422,4 @@ export default function ReadingMorphCard({
     mq.addEventListener("change", onMq)
     // An initial face that is already open starts there, without a morph.
     if (open) { anim.current.m = 1; target.current.m = 1 }
+    measure()
