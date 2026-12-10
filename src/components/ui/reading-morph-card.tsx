@@ -257,3 +257,5 @@ export default function ReadingMorphCard({
       const d = el.children[1] as HTMLElement
       if (l) l.style.clipPath = "inset(0 -40px " + c[0] + "px -40px)"
       if (d) d.style.clipPath = "inset(" + c[1] + "px -40px 0 -40px)"
+    }
+
