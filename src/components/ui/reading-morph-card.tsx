@@ -362,3 +362,4 @@ export default function ReadingMorphCard({
       }
       const sb = statsBEls[bi++] || sa
       return [sa, sb]
+    })
