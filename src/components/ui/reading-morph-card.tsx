@@ -237,3 +237,4 @@ export default function ReadingMorphCard({
     const g = geo.current
     const L = live.current
     const card = cardRef.current
+    if (!g || !card) return
