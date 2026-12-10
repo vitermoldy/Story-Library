@@ -509,3 +509,5 @@ export default function ReadingMorphCard({
       }}
     >
       <style>{css}</style>
+      {fontHref ? <link rel="stylesheet" href={fontHref} /> : null}
+
