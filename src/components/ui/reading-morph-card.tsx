@@ -286,3 +286,4 @@ export default function ReadingMorphCard({
       place(L.title, t)
       L.title.style.width = t.w + 1 + "px"
       L.title.style.fontSize = lerp(25, 29, mt) + "px"
+      ink(L.title, t, fb)
