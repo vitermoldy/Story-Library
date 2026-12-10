@@ -23,3 +23,4 @@ export default function Demo() {
         alignItems: "center",
         justifyContent: "center",
         padding: "36px 16px",
+        overflow: "hidden",
