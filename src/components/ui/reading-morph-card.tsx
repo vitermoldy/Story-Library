@@ -341,3 +341,4 @@ export default function ReadingMorphCard({
   const measure = React.useCallback(() => {
     const card = cardRef.current
     const A = ghostA.current
+    const B = ghostB.current
