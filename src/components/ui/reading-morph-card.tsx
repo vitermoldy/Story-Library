@@ -288,3 +288,4 @@ export default function ReadingMorphCard({
       L.title.style.fontSize = lerp(25, 29, mt) + "px"
       ink(L.title, t, fb)
     }
+    const a = at(g.author, mt)
