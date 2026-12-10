@@ -357,3 +357,4 @@ export default function ReadingMorphCard({
     const pairs: [Box, Box][] = statsA.map((sa, i) => {
       if (stats[i] && stats[i].restOnly) {
         const prev = statsBEls[Math.max(bi - 1, 0)] || sa
+        const prevA = statsA[Math.max(i - 1, 0)]
