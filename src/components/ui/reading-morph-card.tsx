@@ -271,3 +271,4 @@ export default function ReadingMorphCard({
     const ctl = seg(m, 0.9, 1)
     if (L.ctl) {
       L.ctl.style.opacity = String(ctl)
+      L.ctl.style.pointerEvents = ctl > 0.6 ? "auto" : "none"
