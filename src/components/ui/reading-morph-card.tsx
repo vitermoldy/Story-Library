@@ -20,3 +20,4 @@ import * as React from "react"
  * changes its font size, so pixels and glyphs stay sharp. Every piece of text
  * carries two inks with identical geometry, light and dark, clipped at the
  * frame's bottom edge: the part over the painting is light, the part on the
+ * card is dark, so nothing goes grey or loses contrast mid-flight.
