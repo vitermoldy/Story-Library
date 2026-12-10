@@ -534,3 +534,4 @@ export default function ReadingMorphCard({
         <div className="rmc-body">
           <span className="rmc-t" style={{ fontSize: 29 }}>{title}</span>
           <span className="rmc-a">{author}</span>
+          <p className="rmc-syn">{synopsis}</p>
