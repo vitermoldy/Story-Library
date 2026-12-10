@@ -440,3 +440,4 @@ export default function ReadingMorphCard({
       if (document.fonts) document.fonts.removeEventListener("loadingdone", onFonts)
       mq.removeEventListener("change", onMq)
       if (st.raf) cancelAnimationFrame(st.raf)
+      st.raf = 0
