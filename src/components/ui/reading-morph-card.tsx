@@ -443,3 +443,5 @@ export default function ReadingMorphCard({
       st.raf = 0
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [measure])
+
