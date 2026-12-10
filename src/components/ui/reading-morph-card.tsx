@@ -227,3 +227,4 @@ export default function ReadingMorphCard({
   const [hovered, setHovered] = React.useState(false)
   const [focusOpen, setFocusOpen] = React.useState(false)
   const [tapped, setTapped] = React.useState(false)
+  const [index, setIndex] = React.useState(0)
