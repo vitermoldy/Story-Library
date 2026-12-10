@@ -331,3 +331,4 @@ export default function ReadingMorphCard({
     })
     const syn = seg(m, 0.84, 1)
     if (L.syn) {
+      L.syn.style.transform = "translate3d(" + g.synopsis.x + "px," + (g.synopsis.y + (1 - syn) * 8) + "px,0)"
