@@ -445,3 +445,4 @@ export default function ReadingMorphCard({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [measure])
 
+  // A tap outside closes a tapped-open card.
