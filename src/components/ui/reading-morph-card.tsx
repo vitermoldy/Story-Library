@@ -370,3 +370,4 @@ export default function ReadingMorphCard({
       title: [r(q(A, ".rmc-t")), r(q(B, ".rmc-t"))],
       author: [r(q(A, ".rmc-a")), r(q(B, ".rmc-a"))],
       btn: [r(q(A, ".rmc-gbtn")), r(q(B, ".rmc-gbtn"))],
+      stats: pairs,
