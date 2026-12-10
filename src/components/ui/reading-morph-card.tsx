@@ -617,3 +617,4 @@ export default function ReadingMorphCard({
         <span className="rmc-glass" ref={(el) => { L.glass = el }} />
         <span className="rmc-solid" ref={(el) => { L.solid = el }} />
         <span className="rmc-bl rmc-bl-l" ref={(el) => { L.labelL = el }}>{resumeLabel}</span>
+        <span className="rmc-bl rmc-bl-d" ref={(el) => { L.labelD = el }} aria-hidden="true">{resumeLabel}</span>
