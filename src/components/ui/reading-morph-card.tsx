@@ -392,3 +392,4 @@ export default function ReadingMorphCard({
         const mm = springStep(st.m, st.mv, tg.m, OMEGA, dt)
         st.m = mm[0]; st.mv = mm[1]
         const ss = springStep(st.s, st.sv, tg.s, 7.5, dt)
+        st.s = ss[0]; st.sv = ss[1]
