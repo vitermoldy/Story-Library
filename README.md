@@ -6,3 +6,5 @@ Tab, atau diketuk di HP, kartu berubah jadi terang: lukisan mengecil jadi bingka
 adegan, judul turun ke bawahnya, sinopsis muncul, dan tombol pindah ke kanan bawah. Komponennya
 `reading-morph-card` dari 21st.dev, dipasang dari `prompt.txt`.
 
+## Menjalankan
+
