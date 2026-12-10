@@ -449,3 +449,4 @@ export default function ReadingMorphCard({
   React.useEffect(() => {
     if (!tapped) return
     const onDown = (e: PointerEvent) => {
+      if (cardRef.current && !cardRef.current.contains(e.target as Node)) setTapped(false)
