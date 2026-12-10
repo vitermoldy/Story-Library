@@ -315,3 +315,4 @@ export default function ReadingMorphCard({
     if (L.labelD) L.labelD.style.clipPath = bottom
 
     g.stats.forEach((p, i) => {
+      const el = L.stats[i]
