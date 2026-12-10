@@ -71,3 +71,4 @@ const DEFAULT_SCENES: ReadingScene[] = [
   { src: BASE + "scene-5.webp", alt: "Shafts of ember light falling into a vast sea cave" },
 ]
 
+const DEFAULT_STATS: ReadingStat[] = [
