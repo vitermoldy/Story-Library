@@ -24,3 +24,4 @@ import * as React from "react"
  * Mouse-out reverses from wherever the spring is. Under
  * prefers-reduced-motion the card switches faces instantly.
  *
+ * Self-contained: React is the only import. The scenes come from the catalog
