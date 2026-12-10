@@ -245,3 +245,4 @@ export default function ReadingMorphCard({
     const m = seg(anim.current.m, 0, 1)
     const mf = lead(m, 1.5)
     const mt = lead(m, 2.4)
+    const mb = lead(m, 3)
