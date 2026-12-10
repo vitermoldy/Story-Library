@@ -515,3 +515,4 @@ export default function ReadingMorphCard({
       <div ref={ghostA} className="rmc-ghost rmc-ghost-a" aria-hidden="true">
         <div className="rmc-head">
           <div className="rmc-headtxt">
+            <span className="rmc-t" style={{ fontSize: 25 }}>{title}</span>
