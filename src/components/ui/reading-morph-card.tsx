@@ -571,3 +571,4 @@ export default function ReadingMorphCard({
           </button>
           <button type="button" className="rmc-arrow" style={{ right: 10 }} aria-label="Next scene" onClick={() => go(1)} onPointerUp={stop}>
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3.5 10.5 8 6 12.5" /></svg>
+          </button>
