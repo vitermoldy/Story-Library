@@ -202,3 +202,4 @@ type Live = {
 export default function ReadingMorphCard({
   title = "Cinderwake",
   author = "by Tamsin Ardell",
+  synopsis = "Sent to carry the last lantern across the ash coast, a ferrywoman follows a light that burns inside the fog itself, toward a shore that remembers everyone who failed to cross, and keeps their names in the tide for whoever comes next.",
