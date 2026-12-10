@@ -25,3 +25,4 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 
 ## Struktur
 
+| File | Isi |
