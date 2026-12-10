@@ -26,3 +26,4 @@ export default function Demo() {
         overflow: "hidden",
       }}
     >
+      {/* fontHref null: Geist comes from @fontsource-variable/geist (see index.css). */}
