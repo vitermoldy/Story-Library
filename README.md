@@ -13,3 +13,5 @@ npm install
 npm run dev        # http://localhost:5209/
 npm run build      # cek tipe lalu hasil build di dist/
 npm run preview    # http://localhost:4209/
+```
+
