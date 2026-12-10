@@ -304,3 +304,4 @@ export default function ReadingMorphCard({
     if (L.btnShadow) {
       place(L.btnShadow, b)
       L.btnShadow.style.width = b.w + "px"
+      L.btnShadow.style.height = b.h + "px"
