@@ -129,3 +129,4 @@ const css =
   ".rmc-card *,.rmc-card *::before,.rmc-card *::after{box-sizing:border-box}" +
   ".rmc-card img{max-width:none}" +
   ".rmc-card:focus-visible{box-shadow:0 28px 60px -24px rgba(0,0,0,.45),0 0 0 2px #e2763f}" +
+  ".rmc-ghost{position:absolute;inset:0;visibility:hidden;pointer-events:none;display:flex;flex-direction:column}" +
