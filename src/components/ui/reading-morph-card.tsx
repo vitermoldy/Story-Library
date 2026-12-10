@@ -551,3 +551,4 @@ export default function ReadingMorphCard({
         {scenes.map((sc, j) => (
           <img
             key={sc.src + j}
+            ref={(el) => { L.slides[j] = el }}
