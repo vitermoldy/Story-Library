@@ -388,3 +388,4 @@ export default function ReadingMorphCard({
       const tg = target.current
       if (st.reduced) {
         st.m = tg.m; st.mv = 0; st.s = tg.s; st.sv = 0
+      } else {
