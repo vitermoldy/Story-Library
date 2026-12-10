@@ -488,3 +488,4 @@ export default function ReadingMorphCard({
       data-open={isOpen ? "true" : "false"}
       onPointerEnter={(e) => { if (e.pointerType === "mouse") setHovered(true) }}
       onPointerLeave={(e) => { if (e.pointerType === "mouse") setHovered(false) }}
+      onPointerUp={(e) => {
