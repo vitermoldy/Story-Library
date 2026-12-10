@@ -335,3 +335,5 @@ export default function ReadingMorphCard({
       L.syn.style.width = g.synopsis.w + "px"
       L.syn.style.opacity = String(syn)
     }
+  }, [n, stats])
+
