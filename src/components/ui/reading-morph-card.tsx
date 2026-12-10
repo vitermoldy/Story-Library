@@ -144,3 +144,4 @@ const css =
   ".rmc-ghost-b .rmc-gbtn{margin-left:auto}" +
   ".rmc-t{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:400;letter-spacing:-.02em;line-height:1.18}" +
   ".rmc-a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;line-height:1.3;margin-top:3px}" +
+  ".rmc-ghost-b .rmc-a{margin-top:4px}" +
