@@ -209,3 +209,4 @@ export default function ReadingMorphCard({
   onResume,
   open,
   width = "460px",
+  height = "544px",
