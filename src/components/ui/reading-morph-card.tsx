@@ -242,3 +242,4 @@ export default function ReadingMorphCard({
     // The spring is shaped through a smoothstep, so both ends land without a long tail.
     // The frame leads a little, text more and the button most, so everything is
     // clear of the frame's edge before the synopsis and controls arrive.
+    const m = seg(anim.current.m, 0, 1)
