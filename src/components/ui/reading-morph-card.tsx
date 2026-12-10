@@ -415,3 +415,4 @@ export default function ReadingMorphCard({
     kick()
   }, [index, kick])
 
+  React.useLayoutEffect(() => {
