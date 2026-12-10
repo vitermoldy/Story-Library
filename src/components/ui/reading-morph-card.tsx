@@ -219,3 +219,4 @@ export default function ReadingMorphCard({
   const live = React.useRef<Live>({
     frame: null, scrim: null, ctl: null, title: null, author: null, btn: null, btnShadow: null,
     glass: null, solid: null, labelL: null, labelD: null, syn: null, slides: [], stats: [], dividers: [],
+  })
