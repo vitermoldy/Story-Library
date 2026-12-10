@@ -503,3 +503,4 @@ export default function ReadingMorphCard({
       }}
       onKeyDown={(e) => {
         if (e.key === "Escape") { setFocusOpen(false); setTapped(false); return }
+        if (!isOpen) return
