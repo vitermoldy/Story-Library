@@ -550,3 +550,4 @@ export default function ReadingMorphCard({
       <div className="rmc-frame" ref={(el) => { L.frame = el }}>
         {scenes.map((sc, j) => (
           <img
+            key={sc.src + j}
