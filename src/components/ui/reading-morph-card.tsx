@@ -206,3 +206,4 @@ export default function ReadingMorphCard({
   stats = DEFAULT_STATS,
   scenes = DEFAULT_SCENES,
   resumeLabel = "Resume Reading",
+  onResume,
