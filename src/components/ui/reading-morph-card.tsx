@@ -350,3 +350,4 @@ export default function ReadingMorphCard({
       return { x: q.left - cr.left, y: q.top - cr.top, w: q.width, h: q.height }
     }
     const q = (root: HTMLElement, sel: string) => root.querySelector(sel)
+    const qa = (root: HTMLElement, sel: string) => Array.prototype.slice.call(root.querySelectorAll(sel)) as Element[]
