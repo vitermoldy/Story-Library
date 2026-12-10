@@ -613,3 +613,4 @@ export default function ReadingMorphCard({
         ref={(el) => { L.btn = el }}
         onClick={() => { if (onResume) onResume() }}
         onPointerUp={stop}
+      >
