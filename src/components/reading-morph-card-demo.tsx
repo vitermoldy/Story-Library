@@ -24,3 +24,4 @@ export default function Demo() {
         justifyContent: "center",
         padding: "36px 16px",
         overflow: "hidden",
+      }}
