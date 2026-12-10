@@ -233,3 +233,4 @@ export default function ReadingMorphCard({
   const shownStats = stats.filter((s) => !s.restOnly)
 
   // ---- draw one frame from the current spring values ----------------------
+  const draw = React.useCallback(() => {
