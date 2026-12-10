@@ -81,3 +81,4 @@ const DEFAULT_STATS: ReadingStat[] = [
 // #region motion
 export const clamp01 = (x: number) => (x < 0 ? 0 : x > 1 ? 1 : x)
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t
+/** Progress of x through [a, b], eased in and out. */
