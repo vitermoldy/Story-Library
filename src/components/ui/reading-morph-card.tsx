@@ -55,3 +55,4 @@ export interface ReadingMorphCardProps {
   width?: string
   /** Card height. Must be a definite length. */
   height?: string
+  /** Google Fonts stylesheet, or null to bring your own. */
