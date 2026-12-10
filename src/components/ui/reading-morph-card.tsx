@@ -52,3 +52,4 @@ export interface ReadingMorphCardProps {
   /** Force a face: true = light, false = dark. Leave undefined for hover/focus/tap. */
   open?: boolean
   /** Card width; it never grows past its container. */
+  width?: string
