@@ -194,3 +194,4 @@ type Live = {
   labelL: HTMLSpanElement | null
   labelD: HTMLSpanElement | null
   syn: HTMLParagraphElement | null
+  slides: (HTMLImageElement | null)[]
