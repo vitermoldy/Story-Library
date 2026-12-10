@@ -458,3 +458,4 @@ export default function ReadingMorphCard({
   const go = (d: number) => setIndex((i) => i + d)
   const goTo = (j: number) =>
     setIndex((i) => {
+      const cur = ((i % n) + n) % n
