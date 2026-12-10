@@ -14,3 +14,4 @@ import * as React from "react"
  * synopsis and carousel controls settle in last.
  *
  * How the morph works: both faces are laid out for real, in flow, as hidden
+ * ghost layouts inside the card. Their boxes are measured, and every live
