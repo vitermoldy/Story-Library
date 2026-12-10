@@ -326,3 +326,4 @@ export default function ReadingMorphCard({
       const el = L.dividers[i]
       if (!el) return
       place(el, d)
+      el.style.height = d.h + "px"
