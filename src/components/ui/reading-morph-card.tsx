@@ -556,3 +556,4 @@ export default function ReadingMorphCard({
             src={sc.src}
             alt={j === current ? sc.alt : ""}
             aria-hidden={j === current ? undefined : true}
+            width={1536}
