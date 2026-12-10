@@ -92,3 +92,4 @@ export function springStep(x: number, v: number, target: number, omega: number, 
   const c = v + omega * d
   const e = Math.exp(-omega * dt)
   return [target + (d + c * dt) * e, (c - omega * (d + c * dt)) * e]
+}
