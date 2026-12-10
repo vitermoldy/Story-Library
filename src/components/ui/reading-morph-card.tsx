@@ -424,3 +424,4 @@ export default function ReadingMorphCard({
     if (open) { anim.current.m = 1; target.current.m = 1 }
     measure()
     // Re-measure whenever the card or any ghost box changes size: a resize, or the webfont arriving.
+    const ro = new ResizeObserver(() => measure())
