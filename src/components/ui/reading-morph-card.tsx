@@ -462,3 +462,4 @@ export default function ReadingMorphCard({
       let d = j - cur
       if (d > n / 2) d -= n
       if (d < -n / 2) d += n
+      return i + d
