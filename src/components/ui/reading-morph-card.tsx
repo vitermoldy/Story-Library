@@ -15,3 +15,4 @@ import * as React from "react"
  *
  * How the morph works: both faces are laid out for real, in flow, as hidden
  * ghost layouts inside the card. Their boxes are measured, and every live
+ * layer is driven between its two boxes from one spring value. Nothing is
