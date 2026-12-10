@@ -251,3 +251,4 @@ export default function ReadingMorphCard({
       w: lerp(p[0].w, p[1].w, k), h: lerp(p[0].h, p[1].h, k),
     })
     const place = (el: HTMLElement, b: Box) => { el.style.transform = "translate3d(" + b.x + "px," + b.y + "px,0)" }
+    const ink = (el: HTMLElement, b: Box, fb: number) => {
