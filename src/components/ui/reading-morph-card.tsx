@@ -42,3 +42,4 @@ export interface ReadingScene {
 
 export interface ReadingMorphCardProps {
   title?: string
+  author?: string
