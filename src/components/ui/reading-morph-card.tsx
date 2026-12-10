@@ -582,3 +582,4 @@ export default function ReadingMorphCard({
                 aria-current={j === current ? "true" : "false"}
                 onClick={() => goTo(j)}
                 onPointerUp={stop}
+              />
