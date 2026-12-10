@@ -38,3 +38,4 @@ tetap bahasa Inggris seperti aslinya.
 
 ## Catatan
 
+- Di prompt, gambar adegan diambil dari server pembuat komponen dan font dari Google Fonts.
