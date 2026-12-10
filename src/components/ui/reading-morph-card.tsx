@@ -126,3 +126,4 @@ const OMEGA = 6
 
 const css =
   ".rmc-card{position:relative;flex:none;max-width:100%;overflow:hidden;border-radius:22px;contain:layout paint;isolation:isolate;background:#fff;font-family:Geist,'Inter',ui-sans-serif,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;outline:none;box-shadow:0 28px 60px -24px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.06)}" +
+  ".rmc-card *,.rmc-card *::before,.rmc-card *::after{box-sizing:border-box}" +
