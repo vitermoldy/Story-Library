@@ -295,3 +295,4 @@ export default function ReadingMorphCard({
       ink(L.author, a, fb)
     }
     const b = at(g.btn, mb)
+    const cut = inkCut(b.y, b.h, fb)
