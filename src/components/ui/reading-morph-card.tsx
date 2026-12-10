@@ -186,3 +186,4 @@ type Live = {
   scrim: HTMLDivElement | null
   ctl: HTMLDivElement | null
   title: HTMLDivElement | null
+  author: HTMLDivElement | null
