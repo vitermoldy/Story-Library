@@ -533,3 +533,4 @@ export default function ReadingMorphCard({
         <div className="rmc-gframe" />
         <div className="rmc-body">
           <span className="rmc-t" style={{ fontSize: 29 }}>{title}</span>
+          <span className="rmc-a">{author}</span>
