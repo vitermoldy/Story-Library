@@ -184,3 +184,4 @@ const css =
 type Live = {
   frame: HTMLDivElement | null
   scrim: HTMLDivElement | null
+  ctl: HTMLDivElement | null
