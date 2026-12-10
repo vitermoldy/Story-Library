@@ -44,3 +44,4 @@ export interface ReadingMorphCardProps {
   title?: string
   author?: string
   synopsis?: string
+  stats?: ReadingStat[]
