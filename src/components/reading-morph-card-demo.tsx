@@ -13,3 +13,4 @@ const SCENES: ReadingScene[] = [
 ].map((s) => ({ ...s, src: import.meta.env.BASE_URL + "scenes/" + s.src }))
 
 // Fills the viewport (up to 1200 px) and centres the card. In a short preview
+// frame the card gives up height, never width, so nothing scrolls.
