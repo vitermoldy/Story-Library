@@ -420,3 +420,4 @@ export default function ReadingMorphCard({
     const onMq = () => { anim.current.reduced = mq.matches }
     onMq()
     mq.addEventListener("change", onMq)
+    // An initial face that is already open starts there, without a morph.
