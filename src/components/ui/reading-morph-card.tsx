@@ -512,3 +512,4 @@ export default function ReadingMorphCard({
       {fontHref ? <link rel="stylesheet" href={fontHref} /> : null}
 
       {/* Ghost faces: laid out for real, never shown, measured for the morph. */}
+      <div ref={ghostA} className="rmc-ghost rmc-ghost-a" aria-hidden="true">
