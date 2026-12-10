@@ -542,3 +542,4 @@ export default function ReadingMorphCard({
               ))}
             </div>
             <span className="rmc-gbtn">{resumeLabel}</span>
+          </div>
