@@ -343,3 +343,4 @@ export default function ReadingMorphCard({
     const A = ghostA.current
     const B = ghostB.current
     if (!card || !A || !B) return
+    const cr = card.getBoundingClientRect()
