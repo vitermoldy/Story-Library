@@ -614,3 +614,4 @@ export default function ReadingMorphCard({
         onClick={() => { if (onResume) onResume() }}
         onPointerUp={stop}
       >
+        <span className="rmc-glass" ref={(el) => { L.glass = el }} />
