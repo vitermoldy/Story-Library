@@ -33,3 +33,4 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 | `src/index.css` | Tailwind dan font Geist |
 | `src/lib/utils.ts` | Fungsi `cn()` gaya shadcn |
 
+Judul, penulis, sinopsis, angka, adegan dan teks tombol diatur lewat props di file demo. Teksnya
