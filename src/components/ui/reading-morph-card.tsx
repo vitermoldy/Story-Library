@@ -244,3 +244,4 @@ export default function ReadingMorphCard({
     // clear of the frame's edge before the synopsis and controls arrive.
     const m = seg(anim.current.m, 0, 1)
     const mf = lead(m, 1.5)
+    const mt = lead(m, 2.4)
