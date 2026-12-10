@@ -234,3 +234,4 @@ export default function ReadingMorphCard({
 
   // ---- draw one frame from the current spring values ----------------------
   const draw = React.useCallback(() => {
+    const g = geo.current
