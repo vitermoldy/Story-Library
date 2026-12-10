@@ -349,3 +349,4 @@ export default function ReadingMorphCard({
       const q = el.getBoundingClientRect()
       return { x: q.left - cr.left, y: q.top - cr.top, w: q.width, h: q.height }
     }
+    const q = (root: HTMLElement, sel: string) => root.querySelector(sel)
