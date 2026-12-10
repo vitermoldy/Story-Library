@@ -30,3 +30,4 @@ import * as React from "react"
 
 export interface ReadingStat {
   value: string
+  label: string
