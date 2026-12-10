@@ -364,3 +364,4 @@ export default function ReadingMorphCard({
       return [sa, sb]
     })
     const dividers = qa(A, ".rmc-gdiv").map(r)
+    geo.current = {
