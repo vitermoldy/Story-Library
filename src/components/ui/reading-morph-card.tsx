@@ -64,3 +64,4 @@ const FONT_HREF = "https://fonts.googleapis.com/css2?family=Geist:wght@300;400;5
 const BASE = "https://kedhar-components.pages.dev/reading-morph-card/"
 
 const DEFAULT_SCENES: ReadingScene[] = [
+  { src: BASE + "scene-1.webp", alt: "A lone traveller on a wet shore before a canyon filled with glowing ember fog" },
