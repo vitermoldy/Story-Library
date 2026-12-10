@@ -483,3 +483,4 @@ export default function ReadingMorphCard({
       style={{ width, height }}
       tabIndex={0}
       role="group"
+      aria-roledescription="book card"
