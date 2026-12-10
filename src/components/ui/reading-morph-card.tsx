@@ -565,3 +565,4 @@ export default function ReadingMorphCard({
           />
         ))}
         <div className="rmc-scrim" ref={(el) => { L.scrim = el }} />
+        <div className="rmc-ctl" ref={(el) => { L.ctl = el }} style={{ opacity: 0 }}>
