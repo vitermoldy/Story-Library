@@ -232,3 +232,4 @@ export default function ReadingMorphCard({
   const n = Math.max(scenes.length, 1)
   const shownStats = stats.filter((s) => !s.restOnly)
 
+  // ---- draw one frame from the current spring values ----------------------
