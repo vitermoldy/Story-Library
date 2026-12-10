@@ -588,3 +588,4 @@ export default function ReadingMorphCard({
         </div>
       </div>
 
+      <div className="rmc-live rmc-ink" ref={(el) => { L.title = el }} style={{ zIndex: 2 }}>
