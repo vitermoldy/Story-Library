@@ -555,3 +555,4 @@ export default function ReadingMorphCard({
             className="rmc-slide"
             src={sc.src}
             alt={j === current ? sc.alt : ""}
+            aria-hidden={j === current ? undefined : true}
