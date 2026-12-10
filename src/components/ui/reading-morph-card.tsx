@@ -518,3 +518,4 @@ export default function ReadingMorphCard({
             <span className="rmc-t" style={{ fontSize: 25 }}>{title}</span>
             <span className="rmc-a">{author}</span>
           </div>
+          <span className="rmc-gbtn">{resumeLabel}</span>
