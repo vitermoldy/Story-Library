@@ -383,3 +383,4 @@ export default function ReadingMorphCard({
     if (st.raf) return
     st.last = 0
     const step = (now: number) => {
+      const dt = st.last ? Math.min((now - st.last) / 1000, 1 / 30) : 1 / 60
