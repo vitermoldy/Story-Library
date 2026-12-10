@@ -11,3 +11,4 @@ import * as React from "react"
  * painting insets into a rounded frame that becomes a carousel of scenes from
  * the book, the title travels down under it and grows, the pill drops to the
  * bottom right as a raised light button, the stats reflow beside it, and the
+ * synopsis and carousel controls settle in last.
