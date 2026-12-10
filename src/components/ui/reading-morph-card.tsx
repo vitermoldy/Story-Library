@@ -417,3 +417,4 @@ export default function ReadingMorphCard({
 
   React.useLayoutEffect(() => {
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)")
+    const onMq = () => { anim.current.reduced = mq.matches }
