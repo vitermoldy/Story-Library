@@ -319,3 +319,4 @@ export default function ReadingMorphCard({
       if (!el) return
       const r = at(p, m)
       place(el, r)
+      el.style.opacity = String(stats[i] && stats[i].restOnly ? 1 - seg(m, 0, 0.25) : 1)
