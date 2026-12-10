@@ -20,3 +20,4 @@ export default function Demo() {
       style={{
         height: "min(100svh, 1200px)",
         display: "flex",
+        alignItems: "center",
