@@ -25,3 +25,4 @@
 /* The demo centres the card on a plain page; the shell only clears the browser margin. */
 @layer base {
   html,
+  body {
