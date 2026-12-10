@@ -28,3 +28,4 @@ import * as React from "react"
  * site and were generated with ChatGPT for an invented book.
  */
 
+export interface ReadingStat {
