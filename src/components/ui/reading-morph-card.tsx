@@ -84,3 +84,4 @@ export const lerp = (a: number, b: number, t: number) => a + (b - a) * t
 /** Progress of x through [a, b], eased in and out. */
 export function seg(x: number, a: number, b: number) {
   const t = clamp01((x - a) / (b - a))
+  return t * t * (3 - 2 * t)
