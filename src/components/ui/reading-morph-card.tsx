@@ -236,3 +236,4 @@ export default function ReadingMorphCard({
   const draw = React.useCallback(() => {
     const g = geo.current
     const L = live.current
+    const card = cardRef.current
