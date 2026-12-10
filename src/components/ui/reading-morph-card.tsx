@@ -523,3 +523,4 @@ export default function ReadingMorphCard({
         <div className="rmc-gstats">
           {stats.map((s, i) => (
             <div key={i} style={{ position: "relative" }}>
+              {i > 0 ? <span className="rmc-gdiv" style={{ position: "absolute", left: 0, top: 2, bottom: 2, width: 1 }} /> : null}
