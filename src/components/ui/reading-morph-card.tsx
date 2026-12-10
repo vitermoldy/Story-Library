@@ -69,3 +69,5 @@ const DEFAULT_SCENES: ReadingScene[] = [
   { src: BASE + "scene-3.webp", alt: "A small boat on a black lake under a sunken stone arch lit by ember mist" },
   { src: BASE + "scene-4.webp", alt: "A trail of lanterns across drifts of ash toward a ruined lighthouse" },
   { src: BASE + "scene-5.webp", alt: "Shafts of ember light falling into a vast sea cave" },
+]
+
