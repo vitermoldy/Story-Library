@@ -3,3 +3,4 @@
 Kartu buku "Cinderwake" yang berganti wajah. Saat diam ia berupa lukisan gelap penuh dengan judul,
 penulis, tombol "Resume Reading" dan empat angka bacaan. Saat kursor masuk, kartu difokus dengan
 Tab, atau diketuk di HP, kartu berubah jadi terang: lukisan mengecil jadi bingkai carousel lima
+adegan, judul turun ke bawahnya, sinopsis muncul, dan tombol pindah ke kanan bawah. Komponennya
