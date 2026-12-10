@@ -374,3 +374,4 @@ export default function ReadingMorphCard({
       dividers,
       synopsis: r(q(B, ".rmc-syn")),
     }
+    draw()
