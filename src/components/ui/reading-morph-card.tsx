@@ -154,3 +154,4 @@ const css =
   ".rmc-ghost-b .rmc-gbtn{height:42px;padding:0 20px}" +
   ".rmc-live{position:absolute;left:0;top:0;will-change:transform}" +
   ".rmc-ink>span{display:block}" +
+  ".rmc-ink>.rmc-inkd{position:absolute;left:0;top:0;width:100%}" +
