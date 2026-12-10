@@ -1,3 +1,4 @@
 @import 'tailwindcss';
 
 /*
+ * The card asks for Geist (weights 300 to 500). The demo passes fontHref={null} so it does not
