@@ -3,3 +3,4 @@
 /*
  * The card asks for Geist (weights 300 to 500). The demo passes fontHref={null} so it does not
  * fetch Google Fonts; the variable font comes from @fontsource-variable/geist (SIL Open Font
+ * License), served from this build, under the family name the component uses.
