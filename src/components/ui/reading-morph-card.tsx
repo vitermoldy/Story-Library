@@ -192,3 +192,4 @@ type Live = {
   glass: HTMLSpanElement | null
   solid: HTMLSpanElement | null
   labelL: HTMLSpanElement | null
+  labelD: HTMLSpanElement | null
