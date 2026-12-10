@@ -521,3 +521,4 @@ export default function ReadingMorphCard({
           <span className="rmc-gbtn">{resumeLabel}</span>
         </div>
         <div className="rmc-gstats">
+          {stats.map((s, i) => (
