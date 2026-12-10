@@ -372,3 +372,4 @@ export default function ReadingMorphCard({
       btn: [r(q(A, ".rmc-gbtn")), r(q(B, ".rmc-gbtn"))],
       stats: pairs,
       dividers,
+      synopsis: r(q(B, ".rmc-syn")),
