@@ -355,3 +355,4 @@ export default function ReadingMorphCard({
     const statsBEls = qa(B, ".rmc-gs").map(r)
     let bi = 0
     const pairs: [Box, Box][] = statsA.map((sa, i) => {
+      if (stats[i] && stats[i].restOnly) {
