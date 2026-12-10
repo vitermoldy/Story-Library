@@ -239,3 +239,4 @@ export default function ReadingMorphCard({
     const card = cardRef.current
     if (!g || !card) return
     const { s } = anim.current
+    // The spring is shaped through a smoothstep, so both ends land without a long tail.
