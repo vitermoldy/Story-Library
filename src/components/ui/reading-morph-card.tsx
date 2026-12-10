@@ -259,3 +259,4 @@ export default function ReadingMorphCard({
       if (d) d.style.clipPath = "inset(" + c[1] + "px -40px 0 -40px)"
     }
 
+    const f = at(g.frame, mf)
