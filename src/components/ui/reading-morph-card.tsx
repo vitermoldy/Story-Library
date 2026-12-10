@@ -558,3 +558,4 @@ export default function ReadingMorphCard({
             aria-hidden={j === current ? undefined : true}
             width={1536}
             height={1024}
+            loading="eager"
