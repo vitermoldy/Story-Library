@@ -214,3 +214,4 @@ export default function ReadingMorphCard({
   className,
 }: ReadingMorphCardProps) {
   const cardRef = React.useRef<HTMLDivElement>(null)
+  const ghostA = React.useRef<HTMLDivElement>(null)
