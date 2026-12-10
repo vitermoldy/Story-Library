@@ -221,3 +221,4 @@ export default function ReadingMorphCard({
     glass: null, solid: null, labelL: null, labelD: null, syn: null, slides: [], stats: [], dividers: [],
   })
   const geo = React.useRef<Geo | null>(null)
+  const anim = React.useRef({ m: 0, mv: 0, s: 0, sv: 0, raf: 0, last: 0, reduced: false })
