@@ -21,3 +21,4 @@ export default function Demo() {
         height: "min(100svh, 1200px)",
         display: "flex",
         alignItems: "center",
+        justifyContent: "center",
