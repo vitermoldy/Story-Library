@@ -581,3 +581,4 @@ export default function ReadingMorphCard({
                 aria-label={"Show scene " + (j + 1) + " of " + n}
                 aria-current={j === current ? "true" : "false"}
                 onClick={() => goTo(j)}
+                onPointerUp={stop}
