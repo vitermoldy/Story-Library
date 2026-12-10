@@ -552,3 +552,4 @@ export default function ReadingMorphCard({
           <img
             key={sc.src + j}
             ref={(el) => { L.slides[j] = el }}
+            className="rmc-slide"
