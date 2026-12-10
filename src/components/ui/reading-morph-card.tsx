@@ -17,3 +17,4 @@ import * as React from "react"
  * ghost layouts inside the card. Their boxes are measured, and every live
  * layer is driven between its two boxes from one spring value. Nothing is
  * enlarged with a transform: the frame changes its width and height and the title
+ * changes its font size, so pixels and glyphs stay sharp. Every piece of text
