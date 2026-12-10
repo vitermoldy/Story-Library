@@ -489,3 +489,4 @@ export default function ReadingMorphCard({
       onPointerEnter={(e) => { if (e.pointerType === "mouse") setHovered(true) }}
       onPointerLeave={(e) => { if (e.pointerType === "mouse") setHovered(false) }}
       onPointerUp={(e) => {
+        if (e.pointerType === "mouse") return
