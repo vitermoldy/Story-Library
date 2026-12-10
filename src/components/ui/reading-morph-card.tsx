@@ -554,3 +554,4 @@ export default function ReadingMorphCard({
             ref={(el) => { L.slides[j] = el }}
             className="rmc-slide"
             src={sc.src}
+            alt={j === current ? sc.alt : ""}
