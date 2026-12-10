@@ -346,3 +346,4 @@ export default function ReadingMorphCard({
     const cr = card.getBoundingClientRect()
     const r = (el: Element | null): Box => {
       if (!el) return { x: 0, y: 0, w: 0, h: 0 }
+      const q = el.getBoundingClientRect()
