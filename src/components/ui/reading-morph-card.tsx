@@ -479,3 +479,4 @@ export default function ReadingMorphCard({
   return (
     <div
       ref={cardRef}
+      className={"rmc-card" + (className ? " " + className : "")}
