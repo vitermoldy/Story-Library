@@ -26,3 +26,5 @@ import * as React from "react"
  *
  * Self-contained: React is the only import. The scenes come from the catalog
  * site and were generated with ChatGPT for an invented book.
+ */
+
