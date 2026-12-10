@@ -213,3 +213,4 @@ export default function ReadingMorphCard({
   fontHref = FONT_HREF,
   className,
 }: ReadingMorphCardProps) {
+  const cardRef = React.useRef<HTMLDivElement>(null)
