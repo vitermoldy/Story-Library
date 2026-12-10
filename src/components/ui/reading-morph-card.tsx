@@ -110,3 +110,4 @@ export function inkCut(y: number, h: number, fb: number) {
 type Box = { x: number; y: number; w: number; h: number }
 type Geo = {
   frame: [Box, Box]
+  title: [Box, Box]
