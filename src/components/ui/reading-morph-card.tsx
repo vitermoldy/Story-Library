@@ -281,3 +281,4 @@ export default function ReadingMorphCard({
       img.style.visibility = near ? "visible" : "hidden"
     })
 
+    const t = at(g.title, mt)
