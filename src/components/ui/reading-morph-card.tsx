@@ -505,3 +505,4 @@ export default function ReadingMorphCard({
         if (e.key === "Escape") { setFocusOpen(false); setTapped(false); return }
         if (!isOpen) return
         if (e.key === "ArrowRight") { e.preventDefault(); go(1) }
+        if (e.key === "ArrowLeft") { e.preventDefault(); go(-1) }
