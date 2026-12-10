@@ -367,3 +367,4 @@ export default function ReadingMorphCard({
     geo.current = {
       // At rest the frame overhangs the card by 1px, so no card colour shows at its rounded edge.
       frame: [{ x: -1, y: -1, w: cr.width + 2, h: cr.height + 2 }, r(q(B, ".rmc-gframe"))],
+      title: [r(q(A, ".rmc-t")), r(q(B, ".rmc-t"))],
