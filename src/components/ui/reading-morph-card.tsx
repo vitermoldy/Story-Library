@@ -541,3 +541,4 @@ export default function ReadingMorphCard({
                 <div key={i} className="rmc-gstat"><span className="rmc-gs">{statBlock(s)}</span></div>
               ))}
             </div>
+            <span className="rmc-gbtn">{resumeLabel}</span>
