@@ -308,3 +308,4 @@ export default function ReadingMorphCard({
       L.btnShadow.style.opacity = String(cut[1] / Math.max(b.h, 1))
     }
     const top = "inset(0 0 " + cut[0] + "px 0)"
+    const bottom = "inset(" + cut[1] + "px 0 0 0)"
