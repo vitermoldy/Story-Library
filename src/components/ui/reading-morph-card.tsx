@@ -104,3 +104,4 @@ export const lead = (p: number, k: number) => 1 - Math.pow(1 - clamp01(p), k)
 export function inkCut(y: number, h: number, fb: number) {
   const cut = Math.min(Math.max(fb - y, 0), h)
   return [h - cut, cut]
+}
