@@ -603,3 +603,4 @@ export default function ReadingMorphCard({
           <span className="rmc-inkd" aria-hidden="true">{statBlock(s)}</span>
         </div>
       ))}
+      {stats.slice(1).map((_, i) => (
