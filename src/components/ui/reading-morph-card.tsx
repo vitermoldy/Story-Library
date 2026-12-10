@@ -90,3 +90,4 @@ export function seg(x: number, a: number, b: number) {
 export function springStep(x: number, v: number, target: number, omega: number, dt: number) {
   const d = x - target
   const c = v + omega * d
+  const e = Math.exp(-omega * dt)
