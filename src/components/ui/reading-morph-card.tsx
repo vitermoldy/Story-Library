@@ -407,3 +407,4 @@ export default function ReadingMorphCard({
 
   React.useEffect(() => {
     target.current.m = isOpen ? 1 : 0
+    kick()
