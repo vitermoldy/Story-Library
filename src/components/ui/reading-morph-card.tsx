@@ -36,3 +36,4 @@ export interface ReadingStat {
 }
 
 export interface ReadingScene {
+  src: string
