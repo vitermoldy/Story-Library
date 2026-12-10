@@ -442,3 +442,4 @@ export default function ReadingMorphCard({
       if (st.raf) cancelAnimationFrame(st.raf)
       st.raf = 0
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
