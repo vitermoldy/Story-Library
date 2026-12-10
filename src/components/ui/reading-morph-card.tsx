@@ -212,3 +212,4 @@ export default function ReadingMorphCard({
   height = "544px",
   fontHref = FONT_HREF,
   className,
+}: ReadingMorphCardProps) {
