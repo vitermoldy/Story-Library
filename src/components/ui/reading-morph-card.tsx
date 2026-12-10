@@ -13,3 +13,4 @@ import * as React from "react"
  * bottom right as a raised light button, the stats reflow beside it, and the
  * synopsis and carousel controls settle in last.
  *
+ * How the morph works: both faces are laid out for real, in flow, as hidden
