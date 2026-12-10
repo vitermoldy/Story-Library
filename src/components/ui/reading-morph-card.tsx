@@ -486,3 +486,4 @@ export default function ReadingMorphCard({
       aria-roledescription="book card"
       aria-label={title + ", " + author}
       data-open={isOpen ? "true" : "false"}
+      onPointerEnter={(e) => { if (e.pointerType === "mouse") setHovered(true) }}
