@@ -33,3 +33,5 @@ export interface ReadingStat {
   label: string
   /** Shown only on the dark face (the light face keeps three stats beside the button). */
   restOnly?: boolean
+}
+
