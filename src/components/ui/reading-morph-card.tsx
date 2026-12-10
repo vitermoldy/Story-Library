@@ -472,3 +472,4 @@ export default function ReadingMorphCard({
   const statBlock = (s: ReadingStat) => (
     <>
       <span className="rmc-sv">{s.value}</span>
+      <span className="rmc-sl">{s.label}</span>
