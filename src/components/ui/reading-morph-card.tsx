@@ -466,3 +466,5 @@ export default function ReadingMorphCard({
     })
   const current = ((index % n) + n) % n
 
+  const stop = (e: React.SyntheticEvent) => e.stopPropagation()
+
