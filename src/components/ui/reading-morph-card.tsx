@@ -484,3 +484,4 @@ export default function ReadingMorphCard({
       tabIndex={0}
       role="group"
       aria-roledescription="book card"
+      aria-label={title + ", " + author}
