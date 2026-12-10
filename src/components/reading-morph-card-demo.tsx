@@ -29,3 +29,4 @@ export default function Demo() {
       {/* fontHref null: Geist comes from @fontsource-variable/geist (see index.css). */}
       <ReadingMorphCard height="min(544px, calc(100svh - 72px))" scenes={SCENES} fontHref={null} />
     </div>
+  )
