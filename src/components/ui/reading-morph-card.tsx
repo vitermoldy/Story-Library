@@ -609,3 +609,4 @@ export default function ReadingMorphCard({
       <div className="rmc-btnshadow" ref={(el) => { L.btnShadow = el }} aria-hidden="true" />
       <button
         type="button"
+        className="rmc-btn"
