@@ -275,3 +275,4 @@ export default function ReadingMorphCard({
     }
     L.slides.forEach((img, j) => {
       if (!img) return
+      const o = ringOffset(j, s, n)
