@@ -577,3 +577,4 @@ export default function ReadingMorphCard({
               <button
                 key={j}
                 type="button"
+                className="rmc-dot"
