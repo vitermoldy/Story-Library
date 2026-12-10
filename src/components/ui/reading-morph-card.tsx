@@ -200,3 +200,4 @@ type Live = {
 }
 
 export default function ReadingMorphCard({
+  title = "Cinderwake",
