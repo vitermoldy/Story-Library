@@ -19,3 +19,4 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 
 ## Cara pakai kartunya
 
+- Mouse: arahkan ke kartu untuk membuka, keluarkan untuk menutup.
