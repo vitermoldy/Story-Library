@@ -249,3 +249,4 @@ export default function ReadingMorphCard({
     const at = (p: [Box, Box], k: number) => ({
       x: lerp(p[0].x, p[1].x, k), y: lerp(p[0].y, p[1].y, k),
       w: lerp(p[0].w, p[1].w, k), h: lerp(p[0].h, p[1].h, k),
+    })
