@@ -333,3 +333,4 @@ export default function ReadingMorphCard({
     if (L.syn) {
       L.syn.style.transform = "translate3d(" + g.synopsis.x + "px," + (g.synopsis.y + (1 - syn) * 8) + "px,0)"
       L.syn.style.width = g.synopsis.w + "px"
+      L.syn.style.opacity = String(syn)
