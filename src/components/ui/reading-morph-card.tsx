@@ -323,3 +323,4 @@ export default function ReadingMorphCard({
       ink(el, r, fb)
     })
     g.dividers.forEach((d, i) => {
+      const el = L.dividers[i]
