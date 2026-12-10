@@ -531,3 +531,4 @@ export default function ReadingMorphCard({
       </div>
       <div ref={ghostB} className="rmc-ghost rmc-ghost-b" aria-hidden="true">
         <div className="rmc-gframe" />
+        <div className="rmc-body">
