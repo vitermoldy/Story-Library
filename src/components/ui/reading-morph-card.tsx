@@ -610,3 +610,4 @@ export default function ReadingMorphCard({
       <button
         type="button"
         className="rmc-btn"
+        ref={(el) => { L.btn = el }}
