@@ -310,3 +310,4 @@ export default function ReadingMorphCard({
     const top = "inset(0 0 " + cut[0] + "px 0)"
     const bottom = "inset(" + cut[1] + "px 0 0 0)"
     if (L.glass) L.glass.style.clipPath = top
+    if (L.labelL) L.labelL.style.clipPath = top
