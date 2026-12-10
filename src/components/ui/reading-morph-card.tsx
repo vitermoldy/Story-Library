@@ -299,3 +299,4 @@ export default function ReadingMorphCard({
     if (L.btn) {
       place(L.btn, b)
       L.btn.style.width = b.w + "px"
+      L.btn.style.height = b.h + "px"
