@@ -322,3 +322,4 @@ export default function ReadingMorphCard({
       el.style.opacity = String(stats[i] && stats[i].restOnly ? 1 - seg(m, 0, 0.25) : 1)
       ink(el, r, fb)
     })
+    g.dividers.forEach((d, i) => {
