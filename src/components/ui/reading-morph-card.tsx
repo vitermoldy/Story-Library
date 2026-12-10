@@ -599,3 +599,4 @@ export default function ReadingMorphCard({
       <p className="rmc-live rmc-syn" ref={(el) => { L.syn = el }} style={{ margin: 0, opacity: 0, zIndex: 1 }}>{synopsis}</p>
       {stats.map((s, i) => (
         <div key={i} className="rmc-live rmc-ink" ref={(el) => { L.stats[i] = el }} style={{ zIndex: 2 }}>
+          <span className="rmc-inkl">{statBlock(s)}</span>
