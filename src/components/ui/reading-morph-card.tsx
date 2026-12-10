@@ -102,3 +102,4 @@ export function ringOffset(j: number, s: number, n: number) {
 export const lead = (p: number, k: number) => 1 - Math.pow(1 - clamp01(p), k)
 /** Clip insets for a box (top y, height h) split at the frame edge fb: [light ink bottom inset, dark ink top inset]. */
 export function inkCut(y: number, h: number, fb: number) {
+  const cut = Math.min(Math.max(fb - y, 0), h)
