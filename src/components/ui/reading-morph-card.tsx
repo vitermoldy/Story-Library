@@ -469,3 +469,4 @@ export default function ReadingMorphCard({
   const stop = (e: React.SyntheticEvent) => e.stopPropagation()
 
   const L = live.current
+  const statBlock = (s: ReadingStat) => (
