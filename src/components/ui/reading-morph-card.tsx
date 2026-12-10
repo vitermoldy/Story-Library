@@ -97,3 +97,4 @@ export function springStep(x: number, v: number, target: number, omega: number, 
 export function ringOffset(j: number, s: number, n: number) {
   const k = j + n * Math.round((s - j) / n)
   return k - s
+}
