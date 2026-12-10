@@ -318,3 +318,4 @@ export default function ReadingMorphCard({
       const el = L.stats[i]
       if (!el) return
       const r = at(p, m)
+      place(el, r)
