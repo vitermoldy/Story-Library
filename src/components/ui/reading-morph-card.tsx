@@ -410,3 +410,4 @@ export default function ReadingMorphCard({
     kick()
   }, [isOpen, kick])
 
+  React.useEffect(() => {
