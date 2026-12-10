@@ -527,3 +527,4 @@ export default function ReadingMorphCard({
               <div className="rmc-gstat"><span className="rmc-gs">{statBlock(s)}</span></div>
             </div>
           ))}
+        </div>
