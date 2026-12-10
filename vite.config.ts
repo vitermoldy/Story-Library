@@ -12,3 +12,4 @@ export default defineConfig({
   base: './',
   server: { port: 5209 },
   preview: { port: 4209 },
+  plugins: [react(), tailwindcss()],
