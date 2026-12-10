@@ -182,3 +182,4 @@ const css =
 
 
 type Live = {
+  frame: HTMLDivElement | null
