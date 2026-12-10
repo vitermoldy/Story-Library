@@ -425,3 +425,4 @@ export default function ReadingMorphCard({
     measure()
     // Re-measure whenever the card or any ghost box changes size: a resize, or the webfont arriving.
     const ro = new ResizeObserver(() => measure())
+    if (cardRef.current) ro.observe(cardRef.current)
