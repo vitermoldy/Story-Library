@@ -48,3 +48,4 @@ export interface ReadingMorphCardProps {
   /** The first scene is the cover painting; the rest join it in the carousel. */
   scenes?: ReadingScene[]
   resumeLabel?: string
+  onResume?: () => void
