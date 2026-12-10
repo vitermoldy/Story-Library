@@ -247,3 +247,4 @@ export default function ReadingMorphCard({
     const mt = lead(m, 2.4)
     const mb = lead(m, 3)
     const at = (p: [Box, Box], k: number) => ({
+      x: lerp(p[0].x, p[1].x, k), y: lerp(p[0].y, p[1].y, k),
