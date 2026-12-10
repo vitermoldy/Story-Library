@@ -324,3 +324,4 @@ export default function ReadingMorphCard({
     })
     g.dividers.forEach((d, i) => {
       const el = L.dividers[i]
+      if (!el) return
