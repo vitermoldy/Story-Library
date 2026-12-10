@@ -112,3 +112,4 @@ type Geo = {
   frame: [Box, Box]
   title: [Box, Box]
   author: [Box, Box]
+  btn: [Box, Box]
