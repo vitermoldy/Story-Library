@@ -188,3 +188,4 @@ type Live = {
   title: HTMLDivElement | null
   author: HTMLDivElement | null
   btn: HTMLButtonElement | null
+  btnShadow: HTMLDivElement | null
