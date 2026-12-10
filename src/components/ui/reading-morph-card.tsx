@@ -493,3 +493,4 @@ export default function ReadingMorphCard({
         if ((e.target as Element).closest("button")) return
         setTapped((v) => !v)
       }}
+      onFocus={(e) => {
