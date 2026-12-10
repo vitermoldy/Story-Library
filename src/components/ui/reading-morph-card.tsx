@@ -9,3 +9,4 @@ import * as React from "react"
  * frosted "Resume Reading" pill top right, four stats along the bottom.
  * Hover it (or tab to it, or tap it) and the same card turns light: the
  * painting insets into a rounded frame that becomes a carousel of scenes from
+ * the book, the title travels down under it and grows, the pill drops to the
