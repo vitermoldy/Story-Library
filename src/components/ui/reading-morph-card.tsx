@@ -312,3 +312,5 @@ export default function ReadingMorphCard({
     if (L.glass) L.glass.style.clipPath = top
     if (L.labelL) L.labelL.style.clipPath = top
     if (L.solid) L.solid.style.clipPath = bottom
+    if (L.labelD) L.labelD.style.clipPath = bottom
+
