@@ -199,3 +199,4 @@ type Live = {
   dividers: (HTMLDivElement | null)[]
 }
 
+export default function ReadingMorphCard({
