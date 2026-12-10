@@ -224,3 +224,4 @@ export default function ReadingMorphCard({
   const anim = React.useRef({ m: 0, mv: 0, s: 0, sv: 0, raf: 0, last: 0, reduced: false })
   const target = React.useRef({ m: 0, s: 0 })
 
+  const [hovered, setHovered] = React.useState(false)
