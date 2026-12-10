@@ -10,3 +10,4 @@ adegan, judul turun ke bawahnya, sinopsis muncul, dan tombol pindah ke kanan baw
 
 ```bash
 npm install
+npm run dev        # http://localhost:5209/
