@@ -423,3 +423,4 @@ export default function ReadingMorphCard({
     // An initial face that is already open starts there, without a morph.
     if (open) { anim.current.m = 1; target.current.m = 1 }
     measure()
+    // Re-measure whenever the card or any ghost box changes size: a resize, or the webfont arriving.
