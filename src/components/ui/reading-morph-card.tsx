@@ -18,3 +18,4 @@ import * as React from "react"
  * layer is driven between its two boxes from one spring value. Nothing is
  * enlarged with a transform: the frame changes its width and height and the title
  * changes its font size, so pixels and glyphs stay sharp. Every piece of text
+ * carries two inks with identical geometry, light and dark, clipped at the
