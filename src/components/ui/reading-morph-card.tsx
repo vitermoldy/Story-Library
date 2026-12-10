@@ -146,3 +146,4 @@ const css =
   ".rmc-a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px;line-height:1.3;margin-top:3px}" +
   ".rmc-ghost-b .rmc-a{margin-top:4px}" +
   ".rmc-syn{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:13px;line-height:1.5;margin:14px 0 0;color:#76767b;font-weight:400}" +
+  ".rmc-gs{display:inline-block;vertical-align:top}" +
