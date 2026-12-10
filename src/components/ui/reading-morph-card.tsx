@@ -35,3 +35,4 @@ export interface ReadingStat {
   restOnly?: boolean
 }
 
+export interface ReadingScene {
