@@ -99,3 +99,4 @@ export function ringOffset(j: number, s: number, n: number) {
   return k - s
 }
 /** Leading curve: reaches its end before p does (power 2 or 3). */
+export const lead = (p: number, k: number) => 1 - Math.pow(1 - clamp01(p), k)
