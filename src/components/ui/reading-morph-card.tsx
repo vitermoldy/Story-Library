@@ -338,3 +338,4 @@ export default function ReadingMorphCard({
   }, [n, stats])
 
   // ---- measure both ghost faces ---------------------------------------------
+  const measure = React.useCallback(() => {
