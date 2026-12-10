@@ -159,3 +159,4 @@ const css =
   ".rmc-inkl .rmc-a{color:rgba(246,244,240,.68)}.rmc-inkd .rmc-a{color:#2a2a2d}" +
   ".rmc-inkl .rmc-sl{color:rgba(246,244,240,.62)}.rmc-inkd .rmc-sl{color:#6a6a6f}" +
   ".rmc-div{background:rgba(255,255,255,.28)}" +
+  ".rmc-frame{position:absolute;left:0;top:0;overflow:hidden;background:#1a1c1f;z-index:0}" +
