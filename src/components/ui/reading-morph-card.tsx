@@ -536,3 +536,4 @@ export default function ReadingMorphCard({
           <span className="rmc-a">{author}</span>
           <p className="rmc-syn">{synopsis}</p>
           <div className="rmc-foot">
+            <div className="rmc-gstats">
