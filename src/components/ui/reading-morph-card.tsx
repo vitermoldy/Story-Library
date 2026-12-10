@@ -294,3 +294,4 @@ export default function ReadingMorphCard({
       L.author.style.width = a.w + 1 + "px"
       ink(L.author, a, fb)
     }
+    const b = at(g.btn, mb)
