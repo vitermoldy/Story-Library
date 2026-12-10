@@ -363,3 +363,4 @@ export default function ReadingMorphCard({
       const sb = statsBEls[bi++] || sa
       return [sa, sb]
     })
+    const dividers = qa(A, ".rmc-gdiv").map(r)
