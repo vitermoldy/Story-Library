@@ -451,3 +451,4 @@ export default function ReadingMorphCard({
     const onDown = (e: PointerEvent) => {
       if (cardRef.current && !cardRef.current.contains(e.target as Node)) setTapped(false)
     }
+    document.addEventListener("pointerdown", onDown)
