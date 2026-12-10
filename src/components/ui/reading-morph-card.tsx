@@ -436,3 +436,4 @@ export default function ReadingMorphCard({
     const st = anim.current
     return () => {
       alive = false
+      ro.disconnect()
