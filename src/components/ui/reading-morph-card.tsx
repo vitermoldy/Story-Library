@@ -229,3 +229,4 @@ export default function ReadingMorphCard({
   const [tapped, setTapped] = React.useState(false)
   const [index, setIndex] = React.useState(0)
   const isOpen = open ?? (hovered || focusOpen || tapped)
+  const n = Math.max(scenes.length, 1)
