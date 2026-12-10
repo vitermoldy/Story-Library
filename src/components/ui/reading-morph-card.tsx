@@ -401,3 +401,4 @@ export default function ReadingMorphCard({
       }
       draw()
       st.raf = settled ? 0 : requestAnimationFrame(step)
+    }
