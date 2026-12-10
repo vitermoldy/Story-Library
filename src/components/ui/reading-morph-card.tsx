@@ -381,3 +381,4 @@ export default function ReadingMorphCard({
   const kick = React.useCallback(() => {
     const st = anim.current
     if (st.raf) return
+    st.last = 0
