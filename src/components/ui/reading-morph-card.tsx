@@ -573,3 +573,4 @@ export default function ReadingMorphCard({
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3.5 10.5 8 6 12.5" /></svg>
           </button>
           <div className="rmc-dots">
+            {scenes.map((_, j) => (
