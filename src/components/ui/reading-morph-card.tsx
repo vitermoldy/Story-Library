@@ -330,3 +330,4 @@ export default function ReadingMorphCard({
       el.style.opacity = String(1 - seg(m, 0, 0.2))
     })
     const syn = seg(m, 0.84, 1)
+    if (L.syn) {
