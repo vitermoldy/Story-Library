@@ -495,3 +495,4 @@ export default function ReadingMorphCard({
       }}
       onFocus={(e) => {
         let visible = false
+        try { visible = (e.target as Element).matches(":focus-visible") } catch { visible = true }
