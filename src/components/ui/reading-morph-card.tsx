@@ -576,3 +576,4 @@ export default function ReadingMorphCard({
             {scenes.map((_, j) => (
               <button
                 key={j}
+                type="button"
