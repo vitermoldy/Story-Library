@@ -448,3 +448,4 @@ export default function ReadingMorphCard({
   // A tap outside closes a tapped-open card.
   React.useEffect(() => {
     if (!tapped) return
+    const onDown = (e: PointerEvent) => {
