@@ -430,3 +430,4 @@ export default function ReadingMorphCard({
       if (gh) gh.querySelectorAll(".rmc-t,.rmc-a,.rmc-gbtn,.rmc-gs,.rmc-syn,.rmc-gframe").forEach((el) => ro.observe(el))
     }
     let alive = true
+    const onFonts = () => { if (alive) measure() }
