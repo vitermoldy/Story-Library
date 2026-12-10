@@ -72,3 +72,4 @@ const DEFAULT_SCENES: ReadingScene[] = [
 ]
 
 const DEFAULT_STATS: ReadingStat[] = [
+  { value: "38%", label: "Progress" },
