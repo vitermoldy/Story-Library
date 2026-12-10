@@ -36,3 +36,5 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 Judul, penulis, sinopsis, angka, adegan dan teks tombol diatur lewat props di file demo. Teksnya
 tetap bahasa Inggris seperti aslinya.
 
+## Catatan
+
