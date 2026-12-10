@@ -566,3 +566,4 @@ export default function ReadingMorphCard({
         ))}
         <div className="rmc-scrim" ref={(el) => { L.scrim = el }} />
         <div className="rmc-ctl" ref={(el) => { L.ctl = el }} style={{ opacity: 0 }}>
+          <button type="button" className="rmc-arrow" style={{ left: 10 }} aria-label="Previous scene" onClick={() => go(-1)} onPointerUp={stop}>
