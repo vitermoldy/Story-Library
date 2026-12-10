@@ -191,3 +191,4 @@ type Live = {
   btnShadow: HTMLDivElement | null
   glass: HTMLSpanElement | null
   solid: HTMLSpanElement | null
+  labelL: HTMLSpanElement | null
