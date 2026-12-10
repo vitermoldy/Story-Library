@@ -460,3 +460,4 @@ export default function ReadingMorphCard({
     setIndex((i) => {
       const cur = ((i % n) + n) % n
       let d = j - cur
+      if (d > n / 2) d -= n
