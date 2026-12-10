@@ -29,3 +29,4 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 | --- | --- |
 | `src/components/ui/reading-morph-card.tsx` | Komponen dari prompt, tidak diubah |
 | `src/components/reading-morph-card-demo.tsx` | Contoh pemakaian dari prompt, dengan gambar dan font lokal |
+| `public/scenes/` | Lima gambar adegan (webp) |
