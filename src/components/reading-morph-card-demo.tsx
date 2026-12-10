@@ -10,3 +10,5 @@ const SCENES: ReadingScene[] = [
   { src: "scene-3.webp", alt: "A small boat on a black lake under a sunken stone arch lit by ember mist" },
   { src: "scene-4.webp", alt: "A trail of lanterns across drifts of ash toward a ruined lighthouse" },
   { src: "scene-5.webp", alt: "Shafts of ember light falling into a vast sea cave" },
+].map((s) => ({ ...s, src: import.meta.env.BASE_URL + "scenes/" + s.src }))
+
