@@ -268,3 +268,4 @@ export default function ReadingMorphCard({
       L.frame.style.borderRadius = lerp(R_OUT + 1, R_IN, mf) + "px"
     }
     if (L.scrim) L.scrim.style.opacity = String(1 - seg(m, 0, 0.5))
+    const ctl = seg(m, 0.9, 1)
