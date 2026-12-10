@@ -19,3 +19,4 @@ import * as React from "react"
  * enlarged with a transform: the frame changes its width and height and the title
  * changes its font size, so pixels and glyphs stay sharp. Every piece of text
  * carries two inks with identical geometry, light and dark, clipped at the
+ * frame's bottom edge: the part over the painting is light, the part on the
