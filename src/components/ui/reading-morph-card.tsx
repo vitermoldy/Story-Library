@@ -98,3 +98,4 @@ export function ringOffset(j: number, s: number, n: number) {
   const k = j + n * Math.round((s - j) / n)
   return k - s
 }
+/** Leading curve: reaches its end before p does (power 2 or 3). */
