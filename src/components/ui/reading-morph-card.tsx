@@ -611,3 +611,4 @@ export default function ReadingMorphCard({
         type="button"
         className="rmc-btn"
         ref={(el) => { L.btn = el }}
+        onClick={() => { if (onResume) onResume() }}
