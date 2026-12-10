@@ -21,3 +21,5 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 
 - Mouse: arahkan ke kartu untuk membuka, keluarkan untuk menutup.
 - Keyboard: Tab untuk membuka, panah kiri/kanan ganti adegan, Esc untuk menutup.
+- HP: ketuk kartu untuk membuka, ketuk di luar kartu untuk menutup.
+
