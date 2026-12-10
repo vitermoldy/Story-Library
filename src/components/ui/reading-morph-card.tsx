@@ -118,3 +118,4 @@ type Geo = {
   synopsis: Box
 }
 
+const R_OUT = 22
