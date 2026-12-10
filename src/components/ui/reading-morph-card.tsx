@@ -138,3 +138,4 @@ const css =
   ".rmc-ghost-a .rmc-gstat:first-child{padding-left:0}" +
   ".rmc-ghost-b{padding:7px;container-type:inline-size}" +
   ".rmc-ghost-b .rmc-gframe{flex:1 1 auto;min-height:96px}" +
+  ".rmc-ghost-b .rmc-body{flex:none;padding:16px 12px 10px 12px}" +
