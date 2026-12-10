@@ -57,3 +57,4 @@ export interface ReadingMorphCardProps {
   height?: string
   /** Google Fonts stylesheet, or null to bring your own. */
   fontHref?: string | null
+  className?: string
