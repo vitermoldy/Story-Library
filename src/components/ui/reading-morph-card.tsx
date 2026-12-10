@@ -274,3 +274,4 @@ export default function ReadingMorphCard({
       L.ctl.style.pointerEvents = ctl > 0.6 ? "auto" : "none"
     }
     L.slides.forEach((img, j) => {
+      if (!img) return
