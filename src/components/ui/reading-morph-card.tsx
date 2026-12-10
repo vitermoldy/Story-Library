@@ -134,3 +134,4 @@ const css =
   ".rmc-ghost-a .rmc-head{display:flex;align-items:center;gap:14px}" +
   ".rmc-ghost-a .rmc-headtxt{flex:1;min-width:0}" +
   ".rmc-ghost-a .rmc-gstats{margin-top:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}" +
+  ".rmc-ghost-a .rmc-gstat{padding:0 10px 0 14px}" +
