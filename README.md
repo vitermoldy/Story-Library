@@ -20,3 +20,4 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 ## Cara pakai kartunya
 
 - Mouse: arahkan ke kartu untuk membuka, keluarkan untuk menutup.
+- Keyboard: Tab untuk membuka, panah kiri/kanan ganti adegan, Esc untuk menutup.
