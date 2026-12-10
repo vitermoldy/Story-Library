@@ -264,3 +264,4 @@ export default function ReadingMorphCard({
     if (L.frame) {
       place(L.frame, f)
       L.frame.style.width = f.w + "px"
+      L.frame.style.height = f.h + "px"
