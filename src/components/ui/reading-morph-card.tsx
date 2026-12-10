@@ -25,3 +25,4 @@ import * as React from "react"
  * prefers-reduced-motion the card switches faces instantly.
  *
  * Self-contained: React is the only import. The scenes come from the catalog
+ * site and were generated with ChatGPT for an invented book.
