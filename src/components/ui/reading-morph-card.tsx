@@ -291,3 +291,4 @@ export default function ReadingMorphCard({
     const a = at(g.author, mt)
     if (L.author) {
       place(L.author, a)
+      L.author.style.width = a.w + 1 + "px"
