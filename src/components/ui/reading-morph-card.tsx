@@ -485,3 +485,4 @@ export default function ReadingMorphCard({
       role="group"
       aria-roledescription="book card"
       aria-label={title + ", " + author}
+      data-open={isOpen ? "true" : "false"}
