@@ -193,3 +193,4 @@ type Live = {
   solid: HTMLSpanElement | null
   labelL: HTMLSpanElement | null
   labelD: HTMLSpanElement | null
+  syn: HTMLParagraphElement | null
