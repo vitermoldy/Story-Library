@@ -132,3 +132,4 @@ const css =
   ".rmc-ghost{position:absolute;inset:0;visibility:hidden;pointer-events:none;display:flex;flex-direction:column}" +
   ".rmc-ghost-a{padding:22px 24px 22px;container-type:inline-size}" +
   ".rmc-ghost-a .rmc-head{display:flex;align-items:center;gap:14px}" +
+  ".rmc-ghost-a .rmc-headtxt{flex:1;min-width:0}" +
