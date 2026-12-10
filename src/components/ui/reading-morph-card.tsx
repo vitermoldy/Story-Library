@@ -419,3 +419,4 @@ export default function ReadingMorphCard({
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)")
     const onMq = () => { anim.current.reduced = mq.matches }
     onMq()
+    mq.addEventListener("change", onMq)
