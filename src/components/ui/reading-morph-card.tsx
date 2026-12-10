@@ -453,3 +453,5 @@ export default function ReadingMorphCard({
     }
     document.addEventListener("pointerdown", onDown)
     return () => document.removeEventListener("pointerdown", onDown)
+  }, [tapped])
+
