@@ -279,3 +279,5 @@ export default function ReadingMorphCard({
       const near = Math.abs(o) < 0.999
       img.style.transform = "translate3d(" + (near ? o * f.w : 2 * f.w) + "px,0,0)"
       img.style.visibility = near ? "visible" : "hidden"
+    })
+
