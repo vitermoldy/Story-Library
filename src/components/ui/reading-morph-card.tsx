@@ -107,3 +107,4 @@ export function inkCut(y: number, h: number, fb: number) {
 }
 // #endregion motion
 
+type Box = { x: number; y: number; w: number; h: number }
