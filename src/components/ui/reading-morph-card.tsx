@@ -342,3 +342,4 @@ export default function ReadingMorphCard({
     const card = cardRef.current
     const A = ghostA.current
     const B = ghostB.current
+    if (!card || !A || !B) return
