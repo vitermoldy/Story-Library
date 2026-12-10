@@ -270,3 +270,4 @@ export default function ReadingMorphCard({
     if (L.scrim) L.scrim.style.opacity = String(1 - seg(m, 0, 0.5))
     const ctl = seg(m, 0.9, 1)
     if (L.ctl) {
+      L.ctl.style.opacity = String(ctl)
