@@ -431,3 +431,4 @@ export default function ReadingMorphCard({
     }
     let alive = true
     const onFonts = () => { if (alive) measure() }
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(onFonts)
