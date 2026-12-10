@@ -201,3 +201,4 @@ type Live = {
 
 export default function ReadingMorphCard({
   title = "Cinderwake",
+  author = "by Tamsin Ardell",
