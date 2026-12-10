@@ -276,3 +276,4 @@ export default function ReadingMorphCard({
     L.slides.forEach((img, j) => {
       if (!img) return
       const o = ringOffset(j, s, n)
+      const near = Math.abs(o) < 0.999
