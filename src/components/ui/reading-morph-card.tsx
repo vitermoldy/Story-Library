@@ -255,3 +255,4 @@ export default function ReadingMorphCard({
       const c = inkCut(b.y, b.h, fb)
       const l = el.children[0] as HTMLElement
       const d = el.children[1] as HTMLElement
+      if (l) l.style.clipPath = "inset(0 -40px " + c[0] + "px -40px)"
