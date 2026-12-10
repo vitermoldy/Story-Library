@@ -380,3 +380,4 @@ export default function ReadingMorphCard({
   // ---- spring loop ------------------------------------------------------------
   const kick = React.useCallback(() => {
     const st = anim.current
+    if (st.raf) return
