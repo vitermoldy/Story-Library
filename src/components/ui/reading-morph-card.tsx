@@ -238,3 +238,4 @@ export default function ReadingMorphCard({
     const L = live.current
     const card = cardRef.current
     if (!g || !card) return
+    const { s } = anim.current
