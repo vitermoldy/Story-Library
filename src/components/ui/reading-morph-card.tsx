@@ -455,3 +455,4 @@ export default function ReadingMorphCard({
     return () => document.removeEventListener("pointerdown", onDown)
   }, [tapped])
 
+  const go = (d: number) => setIndex((i) => i + d)
