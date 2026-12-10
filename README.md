@@ -31,3 +31,5 @@ Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 | `src/components/reading-morph-card-demo.tsx` | Contoh pemakaian dari prompt, dengan gambar dan font lokal |
 | `public/scenes/` | Lima gambar adegan (webp) |
 | `src/index.css` | Tailwind dan font Geist |
+| `src/lib/utils.ts` | Fungsi `cn()` gaya shadcn |
+
