@@ -114,3 +114,4 @@ type Geo = {
   author: [Box, Box]
   btn: [Box, Box]
   stats: [Box, Box][]
+  dividers: Box[]
