@@ -190,3 +190,4 @@ type Live = {
   btn: HTMLButtonElement | null
   btnShadow: HTMLDivElement | null
   glass: HTMLSpanElement | null
+  solid: HTMLSpanElement | null
