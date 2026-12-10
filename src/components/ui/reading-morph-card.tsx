@@ -152,3 +152,4 @@ const css =
   ".rmc-gbtn{flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;font-size:13px;line-height:1;white-space:nowrap}" +
   ".rmc-ghost-a .rmc-gbtn{height:38px;padding:0 20px}" +
   ".rmc-ghost-b .rmc-gbtn{height:42px;padding:0 20px}" +
+  ".rmc-live{position:absolute;left:0;top:0;will-change:transform}" +
