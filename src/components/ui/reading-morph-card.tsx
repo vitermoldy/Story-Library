@@ -298,3 +298,4 @@ export default function ReadingMorphCard({
     const cut = inkCut(b.y, b.h, fb)
     if (L.btn) {
       place(L.btn, b)
+      L.btn.style.width = b.w + "px"
