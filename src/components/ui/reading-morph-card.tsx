@@ -95,3 +95,4 @@ export function springStep(x: number, v: number, target: number, omega: number, 
 }
 /** Offset, in slide widths, of slide j from the carousel position s on a ring of n slides. */
 export function ringOffset(j: number, s: number, n: number) {
+  const k = j + n * Math.round((s - j) / n)
