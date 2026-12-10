@@ -547,3 +547,4 @@ export default function ReadingMorphCard({
       </div>
 
       {/* Live layers. */}
+      <div className="rmc-frame" ref={(el) => { L.frame = el }}>
