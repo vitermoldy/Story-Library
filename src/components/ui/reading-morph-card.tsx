@@ -8,3 +8,4 @@ import * as React from "react"
  * At rest it is a dark, full-bleed painting: title and author top left, a
  * frosted "Resume Reading" pill top right, four stats along the bottom.
  * Hover it (or tab to it, or tap it) and the same card turns light: the
+ * painting insets into a rounded frame that becomes a carousel of scenes from
