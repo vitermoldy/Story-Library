@@ -375,3 +375,5 @@ export default function ReadingMorphCard({
       synopsis: r(q(B, ".rmc-syn")),
     }
     draw()
+  }, [draw, stats])
+
