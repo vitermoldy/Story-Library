@@ -427,3 +427,4 @@ export default function ReadingMorphCard({
     const ro = new ResizeObserver(() => measure())
     if (cardRef.current) ro.observe(cardRef.current)
     for (const gh of [ghostA.current, ghostB.current]) {
+      if (gh) gh.querySelectorAll(".rmc-t,.rmc-a,.rmc-gbtn,.rmc-gs,.rmc-syn,.rmc-gframe").forEach((el) => ro.observe(el))
