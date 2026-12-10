@@ -446,3 +446,4 @@ export default function ReadingMorphCard({
   }, [measure])
 
   // A tap outside closes a tapped-open card.
+  React.useEffect(() => {
