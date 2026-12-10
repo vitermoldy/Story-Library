@@ -17,3 +17,4 @@ const SCENES: ReadingScene[] = [
 export default function Demo() {
   return (
     <div
+      style={{
