@@ -434,3 +434,4 @@ export default function ReadingMorphCard({
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(onFonts)
     if (document.fonts) document.fonts.addEventListener("loadingdone", onFonts)
     const st = anim.current
+    return () => {
