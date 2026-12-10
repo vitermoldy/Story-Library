@@ -365,3 +365,4 @@ export default function ReadingMorphCard({
     })
     const dividers = qa(A, ".rmc-gdiv").map(r)
     geo.current = {
+      // At rest the frame overhangs the card by 1px, so no card colour shows at its rounded edge.
