@@ -413,3 +413,5 @@ export default function ReadingMorphCard({
   React.useEffect(() => {
     target.current.s = index
     kick()
+  }, [index, kick])
+
