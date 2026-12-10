@@ -292,3 +292,4 @@ export default function ReadingMorphCard({
     if (L.author) {
       place(L.author, a)
       L.author.style.width = a.w + 1 + "px"
+      ink(L.author, a, fb)
