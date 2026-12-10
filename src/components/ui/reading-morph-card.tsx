@@ -500,3 +500,4 @@ export default function ReadingMorphCard({
       }}
       onBlur={(e) => {
         if (!cardRef.current || !cardRef.current.contains(e.relatedTarget as Node)) setFocusOpen(false)
+      }}
