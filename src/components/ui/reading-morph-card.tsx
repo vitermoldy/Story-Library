@@ -539,3 +539,4 @@ export default function ReadingMorphCard({
             <div className="rmc-gstats">
               {shownStats.map((s, i) => (
                 <div key={i} className="rmc-gstat"><span className="rmc-gs">{statBlock(s)}</span></div>
+              ))}
