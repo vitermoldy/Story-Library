@@ -86,3 +86,4 @@ export function seg(x: number, a: number, b: number) {
   const t = clamp01((x - a) / (b - a))
   return t * t * (3 - 2 * t)
 }
+/** One exact step of a critically damped spring: no overshoot, reversible mid-flight. */
