@@ -18,3 +18,4 @@ export default function Demo() {
   return (
     <div
       style={{
+        height: "min(100svh, 1200px)",
