@@ -519,3 +519,4 @@ export default function ReadingMorphCard({
             <span className="rmc-a">{author}</span>
           </div>
           <span className="rmc-gbtn">{resumeLabel}</span>
+        </div>
