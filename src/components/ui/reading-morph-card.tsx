@@ -564,3 +564,4 @@ export default function ReadingMorphCard({
             style={{ maxWidth: "none", width: "100%", height: "100%" }}
           />
         ))}
+        <div className="rmc-scrim" ref={(el) => { L.scrim = el }} />
