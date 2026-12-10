@@ -105,3 +105,5 @@ export function inkCut(y: number, h: number, fb: number) {
   const cut = Math.min(Math.max(fb - y, 0), h)
   return [h - cut, cut]
 }
+// #endregion motion
+
