@@ -17,3 +17,5 @@ npm run preview    # http://localhost:4209/
 
 Jalankan dari `C:\MyRepo\Story-Library` (huruf C besar).
 
+## Cara pakai kartunya
+
