@@ -561,3 +561,4 @@ export default function ReadingMorphCard({
             loading="eager"
             decoding="async"
             draggable={false}
+            style={{ maxWidth: "none", width: "100%", height: "100%" }}
