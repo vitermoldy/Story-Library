@@ -16,3 +16,4 @@ const SCENES: ReadingScene[] = [
 // frame the card gives up height, never width, so nothing scrolls.
 export default function Demo() {
   return (
+    <div
