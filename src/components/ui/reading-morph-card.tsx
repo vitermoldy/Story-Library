@@ -437,3 +437,4 @@ export default function ReadingMorphCard({
     return () => {
       alive = false
       ro.disconnect()
+      if (document.fonts) document.fonts.removeEventListener("loadingdone", onFonts)
