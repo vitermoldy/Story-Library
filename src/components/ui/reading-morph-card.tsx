@@ -360,3 +360,4 @@ export default function ReadingMorphCard({
         const prevA = statsA[Math.max(i - 1, 0)]
         return [sa, { x: prev.x + (sa.x - prevA.x), y: prev.y, w: sa.w, h: sa.h }]
       }
+      const sb = statsBEls[bi++] || sa
