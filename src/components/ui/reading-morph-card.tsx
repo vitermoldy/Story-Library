@@ -456,3 +456,4 @@ export default function ReadingMorphCard({
   }, [tapped])
 
   const go = (d: number) => setIndex((i) => i + d)
+  const goTo = (j: number) =>
