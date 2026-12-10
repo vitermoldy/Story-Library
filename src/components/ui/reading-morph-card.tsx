@@ -297,3 +297,4 @@ export default function ReadingMorphCard({
     const b = at(g.btn, mb)
     const cut = inkCut(b.y, b.h, fb)
     if (L.btn) {
+      place(L.btn, b)
