@@ -578,3 +578,4 @@ export default function ReadingMorphCard({
                 key={j}
                 type="button"
                 className="rmc-dot"
+                aria-label={"Show scene " + (j + 1) + " of " + n}
