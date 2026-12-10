@@ -196,3 +196,4 @@ type Live = {
   syn: HTMLParagraphElement | null
   slides: (HTMLImageElement | null)[]
   stats: (HTMLDivElement | null)[]
+  dividers: (HTMLDivElement | null)[]
