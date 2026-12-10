@@ -19,3 +19,4 @@ export default function Demo() {
     <div
       style={{
         height: "min(100svh, 1200px)",
+        display: "flex",
