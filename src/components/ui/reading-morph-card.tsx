@@ -60,3 +60,4 @@ export interface ReadingMorphCardProps {
   className?: string
 }
 
+const FONT_HREF = "https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap"
