@@ -12,3 +12,4 @@ const SCENES: ReadingScene[] = [
   { src: "scene-5.webp", alt: "Shafts of ember light falling into a vast sea cave" },
 ].map((s) => ({ ...s, src: import.meta.env.BASE_URL + "scenes/" + s.src }))
 
+// Fills the viewport (up to 1200 px) and centres the card. In a short preview
