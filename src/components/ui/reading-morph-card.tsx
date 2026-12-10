@@ -116,3 +116,5 @@ type Geo = {
   stats: [Box, Box][]
   dividers: Box[]
   synopsis: Box
+}
+
