@@ -394,3 +394,4 @@ export default function ReadingMorphCard({
         const ss = springStep(st.s, st.sv, tg.s, 7.5, dt)
         st.s = ss[0]; st.sv = ss[1]
       }
+      const settled =
