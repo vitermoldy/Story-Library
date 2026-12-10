@@ -314,3 +314,4 @@ export default function ReadingMorphCard({
     if (L.solid) L.solid.style.clipPath = bottom
     if (L.labelD) L.labelD.style.clipPath = bottom
 
+    g.stats.forEach((p, i) => {
