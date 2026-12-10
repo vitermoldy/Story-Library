@@ -508,3 +508,4 @@ export default function ReadingMorphCard({
         if (e.key === "ArrowLeft") { e.preventDefault(); go(-1) }
       }}
     >
+      <style>{css}</style>
