@@ -8,3 +8,4 @@ adegan, judul turun ke bawahnya, sinopsis muncul, dan tombol pindah ke kanan baw
 
 ## Menjalankan
 
+```bash
