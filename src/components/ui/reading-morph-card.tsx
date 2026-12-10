@@ -208,3 +208,4 @@ export default function ReadingMorphCard({
   resumeLabel = "Resume Reading",
   onResume,
   open,
+  width = "460px",
