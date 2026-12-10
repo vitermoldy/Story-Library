@@ -167,3 +167,4 @@ const css =
   ".rmc-arrow:hover{background:rgba(20,20,24,.5)}" +
   ".rmc-arrow svg{width:14px;height:14px;display:block}" +
   ".rmc-dots{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);display:flex;gap:2px}" +
+  ".rmc-dot{width:16px;height:16px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}" +
