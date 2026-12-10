@@ -537,3 +537,4 @@ export default function ReadingMorphCard({
           <p className="rmc-syn">{synopsis}</p>
           <div className="rmc-foot">
             <div className="rmc-gstats">
+              {shownStats.map((s, i) => (
