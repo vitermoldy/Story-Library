@@ -40,3 +40,4 @@ export interface ReadingScene {
   alt: string
 }
 
+export interface ReadingMorphCardProps {
