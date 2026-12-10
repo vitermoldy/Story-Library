@@ -78,3 +78,4 @@ const DEFAULT_STATS: ReadingStat[] = [
   { value: "Yesterday", label: "Last Read", restOnly: true },
 ]
 
+// #region motion
