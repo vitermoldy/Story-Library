@@ -480,3 +480,4 @@ export default function ReadingMorphCard({
     <div
       ref={cardRef}
       className={"rmc-card" + (className ? " " + className : "")}
+      style={{ width, height }}
