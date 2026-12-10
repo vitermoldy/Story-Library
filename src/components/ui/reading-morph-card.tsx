@@ -316,3 +316,4 @@ export default function ReadingMorphCard({
 
     g.stats.forEach((p, i) => {
       const el = L.stats[i]
+      if (!el) return
