@@ -130,3 +130,4 @@ const css =
   ".rmc-card img{max-width:none}" +
   ".rmc-card:focus-visible{box-shadow:0 28px 60px -24px rgba(0,0,0,.45),0 0 0 2px #e2763f}" +
   ".rmc-ghost{position:absolute;inset:0;visibility:hidden;pointer-events:none;display:flex;flex-direction:column}" +
+  ".rmc-ghost-a{padding:22px 24px 22px;container-type:inline-size}" +
