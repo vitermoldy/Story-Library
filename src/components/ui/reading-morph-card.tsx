@@ -197,3 +197,5 @@ type Live = {
   slides: (HTMLImageElement | null)[]
   stats: (HTMLDivElement | null)[]
   dividers: (HTMLDivElement | null)[]
+}
+
