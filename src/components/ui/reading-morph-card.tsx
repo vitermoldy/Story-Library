@@ -289,3 +289,4 @@ export default function ReadingMorphCard({
       ink(L.title, t, fb)
     }
     const a = at(g.author, mt)
+    if (L.author) {
