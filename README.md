@@ -40,3 +40,4 @@ tetap bahasa Inggris seperti aslinya.
 
 - Di prompt, gambar adegan diambil dari server pembuat komponen dan font dari Google Fonts.
   Gambar sudah diunduh ke `public/scenes/` dan font Geist diambil dari paket
+  `@fontsource-variable/geist`, jadi halaman tidak meminta apa pun ke luar situs.
