@@ -559,3 +559,4 @@ export default function ReadingMorphCard({
             width={1536}
             height={1024}
             loading="eager"
+            decoding="async"
