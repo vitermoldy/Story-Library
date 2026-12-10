@@ -63,3 +63,4 @@ export interface ReadingMorphCardProps {
 const FONT_HREF = "https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap"
 const BASE = "https://kedhar-components.pages.dev/reading-morph-card/"
 
+const DEFAULT_SCENES: ReadingScene[] = [
