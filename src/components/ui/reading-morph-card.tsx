@@ -498,3 +498,4 @@ export default function ReadingMorphCard({
         try { visible = (e.target as Element).matches(":focus-visible") } catch { visible = true }
         if (visible) setFocusOpen(true)
       }}
+      onBlur={(e) => {
