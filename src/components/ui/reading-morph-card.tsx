@@ -46,3 +46,4 @@ export interface ReadingMorphCardProps {
   synopsis?: string
   stats?: ReadingStat[]
   /** The first scene is the cover painting; the rest join it in the carousel. */
+  scenes?: ReadingScene[]
