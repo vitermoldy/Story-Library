@@ -122,3 +122,5 @@ const R_OUT = 22
 const INSET = 7
 const R_IN = R_OUT - INSET
 
+const OMEGA = 6
+
