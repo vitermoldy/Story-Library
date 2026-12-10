@@ -53,3 +53,4 @@ export interface ReadingMorphCardProps {
   open?: boolean
   /** Card width; it never grows past its container. */
   width?: string
+  /** Card height. Must be a definite length. */
