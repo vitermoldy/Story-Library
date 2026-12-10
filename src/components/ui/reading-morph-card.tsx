@@ -620,3 +620,4 @@ export default function ReadingMorphCard({
         <span className="rmc-bl rmc-bl-d" ref={(el) => { L.labelD = el }} aria-hidden="true">{resumeLabel}</span>
       </button>
     </div>
+  )
