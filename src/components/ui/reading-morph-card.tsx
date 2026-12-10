@@ -253,3 +253,4 @@ export default function ReadingMorphCard({
     const place = (el: HTMLElement, b: Box) => { el.style.transform = "translate3d(" + b.x + "px," + b.y + "px,0)" }
     const ink = (el: HTMLElement, b: Box, fb: number) => {
       const c = inkCut(b.y, b.h, fb)
+      const l = el.children[0] as HTMLElement
