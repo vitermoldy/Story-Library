@@ -405,3 +405,4 @@ export default function ReadingMorphCard({
     st.raf = requestAnimationFrame(step)
   }, [draw])
 
+  React.useEffect(() => {
