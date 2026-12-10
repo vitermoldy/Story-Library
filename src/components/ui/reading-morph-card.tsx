@@ -575,3 +575,4 @@ export default function ReadingMorphCard({
           <div className="rmc-dots">
             {scenes.map((_, j) => (
               <button
+                key={j}
