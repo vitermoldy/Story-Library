@@ -353,3 +353,4 @@ export default function ReadingMorphCard({
     const qa = (root: HTMLElement, sel: string) => Array.prototype.slice.call(root.querySelectorAll(sel)) as Element[]
     const statsA = qa(A, ".rmc-gs").map(r)
     const statsBEls = qa(B, ".rmc-gs").map(r)
+    let bi = 0
