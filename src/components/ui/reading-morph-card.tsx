@@ -340,3 +340,4 @@ export default function ReadingMorphCard({
   // ---- measure both ghost faces ---------------------------------------------
   const measure = React.useCallback(() => {
     const card = cardRef.current
+    const A = ghostA.current
