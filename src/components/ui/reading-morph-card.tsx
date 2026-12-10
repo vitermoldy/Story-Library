@@ -606,3 +606,4 @@ export default function ReadingMorphCard({
       {stats.slice(1).map((_, i) => (
         <div key={i} className="rmc-live rmc-div" ref={(el) => { L.dividers[i] = el }} style={{ width: 1, zIndex: 2 }} aria-hidden="true" />
       ))}
+      <div className="rmc-btnshadow" ref={(el) => { L.btnShadow = el }} aria-hidden="true" />
