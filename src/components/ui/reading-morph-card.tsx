@@ -600,3 +600,4 @@ export default function ReadingMorphCard({
       {stats.map((s, i) => (
         <div key={i} className="rmc-live rmc-ink" ref={(el) => { L.stats[i] = el }} style={{ zIndex: 2 }}>
           <span className="rmc-inkl">{statBlock(s)}</span>
+          <span className="rmc-inkd" aria-hidden="true">{statBlock(s)}</span>
