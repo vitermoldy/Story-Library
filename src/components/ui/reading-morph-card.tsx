@@ -265,3 +265,4 @@ export default function ReadingMorphCard({
       place(L.frame, f)
       L.frame.style.width = f.w + "px"
       L.frame.style.height = f.h + "px"
+      L.frame.style.borderRadius = lerp(R_OUT + 1, R_IN, mf) + "px"
