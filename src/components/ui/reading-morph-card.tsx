@@ -76,3 +76,5 @@ const DEFAULT_STATS: ReadingStat[] = [
   { value: "31 min", label: "Avg. Session" },
   { value: "164", label: "Pages Read" },
   { value: "Yesterday", label: "Last Read", restOnly: true },
+]
+
