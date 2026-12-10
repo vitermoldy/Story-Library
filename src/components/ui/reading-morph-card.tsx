@@ -471,3 +471,4 @@ export default function ReadingMorphCard({
   const L = live.current
   const statBlock = (s: ReadingStat) => (
     <>
+      <span className="rmc-sv">{s.value}</span>
