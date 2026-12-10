@@ -87,3 +87,4 @@ export function seg(x: number, a: number, b: number) {
   return t * t * (3 - 2 * t)
 }
 /** One exact step of a critically damped spring: no overshoot, reversible mid-flight. */
+export function springStep(x: number, v: number, target: number, omega: number, dt: number) {
