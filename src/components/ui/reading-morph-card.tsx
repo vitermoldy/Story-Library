@@ -470,3 +470,4 @@ export default function ReadingMorphCard({
 
   const L = live.current
   const statBlock = (s: ReadingStat) => (
+    <>
