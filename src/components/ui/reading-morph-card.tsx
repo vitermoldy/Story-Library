@@ -31,3 +31,4 @@ import * as React from "react"
 export interface ReadingStat {
   value: string
   label: string
+  /** Shown only on the dark face (the light face keeps three stats beside the button). */
