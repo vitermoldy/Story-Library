@@ -378,3 +378,4 @@ export default function ReadingMorphCard({
   }, [draw, stats])
 
   // ---- spring loop ------------------------------------------------------------
+  const kick = React.useCallback(() => {
