@@ -254,3 +254,4 @@ export default function ReadingMorphCard({
     const ink = (el: HTMLElement, b: Box, fb: number) => {
       const c = inkCut(b.y, b.h, fb)
       const l = el.children[0] as HTMLElement
+      const d = el.children[1] as HTMLElement
