@@ -492,3 +492,4 @@ export default function ReadingMorphCard({
         if (e.pointerType === "mouse") return
         if ((e.target as Element).closest("button")) return
         setTapped((v) => !v)
+      }}
