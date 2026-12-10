@@ -395,3 +395,4 @@ export default function ReadingMorphCard({
         st.s = ss[0]; st.sv = ss[1]
       }
       const settled =
+        Math.abs(st.m - tg.m) < 5e-4 && Math.abs(st.mv) < 5e-3 && Math.abs(st.s - tg.s) < 5e-4 && Math.abs(st.sv) < 5e-3
