@@ -494,3 +494,4 @@ export default function ReadingMorphCard({
         setTapped((v) => !v)
       }}
       onFocus={(e) => {
+        let visible = false
