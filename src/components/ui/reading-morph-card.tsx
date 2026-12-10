@@ -382,3 +382,4 @@ export default function ReadingMorphCard({
     const st = anim.current
     if (st.raf) return
     st.last = 0
+    const step = (now: number) => {
